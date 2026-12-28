@@ -1,0 +1,21 @@
+{
+	"scenario": {
+		"days": [
+			"Hari ke-1 | 21 Oktober (Kamis)",
+			"Hari ke-2 | 22 Oktober (Jumat)",
+			"Hari ke-3 | 23 Oktober (Sabtu)",
+			"Hari ke-4 | 24 Oktober (Minggu)",
+			"Hari ke-5 | 25 Oktober (Senin)",
+			"Hari ke-6 | 26 Oktober (Selasa)",
+			"Hari ke-7 | 27 Oktober (Rabu)",
+			"Hari ke-8 | 28 Oktober (Kamis)",
+			"Hari ke-9 | 29 Oktober (Jumat)",
+			"Hari ke-10 | 30 Oktober (Sabtu)",
+			"Hari ke-11 | 31 Oktober (Minggu)",
+			"Hari ke-12 | 1 November (Senin)",
+			"Hari ke-13 | 2 November (Selasa)"
+		],
+		"dead-end": "Dead end",
+		"osiete": "Pelajaran Ciel"
+	}
+}

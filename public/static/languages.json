@@ -67,5 +67,12 @@
     "dir": "./vi-lacia",
     "last-update": "2026-12-15",
     "fallback": "en-mm"
+  },
+  "id": {
+    "locale": "id-ID",
+    "display-name": "🇮🇩 Bahasa Indonesia",
+    "dir": "./id",
+    "last-update": "2026-12-28",
+    "fallback": "en-mm"
   }
 }

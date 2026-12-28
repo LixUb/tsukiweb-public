@@ -1,0 +1,196 @@
+{
+	"translation": {
+		"name": "LixUb",
+		"desc": "Terjemahan antarmuka bahasa Indonesia. Cerita masih memakai bahasa Inggris (mirror moon).",
+		"url": "https://github.com/LixUb/tsukiweb-public"
+	},
+	"disclaimer": [
+		"Ini adalah versi web Tsukihime, visual novel karya Type-Moon yang terbit pada tahun 2000.",
+		"Game ini mengandung konten dewasa dan hanya ditujukan untuk pemain dewasa.",
+		"Terjemahan ini diterjemahkan oleh https://github.com/LixUb."
+	],
+	"title": {
+		"start": "Mulai Baru",
+		"resume": "Lanjutkan",
+		"load": "Muat",
+		"config": "Pengaturan",
+		"extra": "Ekstra",
+		"about": {
+			"port": "Ini adalah versi web Tsukihime, visual novel karya Type-Moon yang terbit pada tahun 2000.",
+			"project": "Proyek ini tersedia di %0GitHub%1. Beri star kalau kamu suka! Kontribusi sangat diterima.",
+			"feedback": "Kirim masukan atau laporkan bug %0di sini%1.",
+			"data": "Tidak ada data yang dikumpulkan, semuanya disimpan di browser kamu. Kelola datamu %0di sini%1.",
+			"remake": "Pertimbangkan untuk membeli remake-nya, %0Tsukihime - A piece of blue glass moon%1."
+		},
+		"install": "Pasang",
+		"share": "Bagikan",
+		"copied": "Disalin ke clipboard"
+	},
+	"extra": {
+		"gallery": "Galeri",
+		"endings": "Ending",
+		"scenes": "Flowchart",
+		"eclipse": "Eclipse"
+	},
+	"config": {
+		"on": "Aktif",
+		"off": "Mati",
+		"reset": "Reset",
+		"default": "Default",
+		"tab-game": "Game",
+		"tab-audio": "Audio",
+		"tab-controls": "Kontrol",
+		"tab-advanced": "Lanjutan",
+		"volume-master": "Volume utama",
+		"volume-track": "Volume musik",
+		"volume-se": "Volume efek suara",
+		"volume-title-track": "Volume musik menu judul",
+		"volume-system-se": "Volume suara sistem",
+		"track-source": "Sumber musik",
+		"track-sources": {
+			"original": "Original (2000)",
+			"everafter": "Ever After (2002)",
+			"tsukibako": "Tsuki-Bako (2003)"
+		},
+		"track-source-help": [
+			"[b]Original[/b]: Soundtrack asli dari versi lengkap game tahun 2000.",
+			"[b]Ever After[/b]: Remake soundtrack asli, dirilis tahun 2002.",
+			"[b]Tsuki-Bako[/b]: Soundtrack remix yang disertakan dalam paket Tsukihime + PLUS-DISC + Kagetsu Tohya tahun 2003."
+		],
+		"auto-mute": "Bisukan saat keluar dari aplikasi",
+		"ratio": "Rasio tampilan",
+		"ratio-auto": "Otomatis",
+		"ratio-4-3": "4:3",
+		"ratio-16-9": "16:9",
+		"text-speed": "Jeda antarkarakter: %0ms",
+		"text-speed-test": "Tiba-tiba, aku terbangun dengan kaget.",
+		"auto-play-delay-text": "Jeda teks auto-play: %0 dtk",
+		"auto-play-delay-page": "Jeda halaman auto-play: %0 dtk",
+		"adult-title": "Konten dewasa",
+		"adult-blur": "Buramkan gambar",
+		"adult-blur-help": [
+			"Memberi efek blur pada gambar di adegan dewasa."
+		],
+		"adult-warn": "Tawarkan untuk melewati konten H",
+		"fullscreen": "Layar penuh",
+		"language": "Bahasa",
+		"show-locked-content": "Buka konten terkunci",
+		"show-locked-content-help": [
+			"Menampilkan seluruh Galeri, Flowchart, Ending, Eclipse, …",
+			"Juga memenuhi syarat untuk mengakses Far Side.",
+			"Bisa diaktifkan atau dimatikan kapan saja."
+		],
+		"smooth-flashes": "Kurangi kilatan latar",
+		"smooth-flashes-low": "Rendah",
+		"smooth-flashes-high": "Tinggi",
+		"smooth-flashes-help": [
+			"Mengganti pergantian latar yang seketika dengan transisi fade-in.",
+			"Transisi berlangsung 0,08 detik (%0) atau 0,15 detik (%1)"
+		],
+		"game-font": "Font teks game",
+		"game-font-help": [
+			"Font default sudah disertakan dalam proyek.",
+			"Untuk memilih font lain, ketik namanya. Font akan dimuat dari %0 jika tersedia, kalau tidak, dari perangkatmu."
+		],
+		"display-badges": "Tampilkan poin afeksi dan flag",
+		"data": "Penyimpanan data",
+		"data-export": "Ekspor",
+		"data-import": "Impor",
+		"data-erase": "Hapus",
+		"data-erase-warning": "Semua save, pengaturan, dan progres akan dihapus. Kamu yakin?",
+		"data-erase-confirm": "Semua data sudah dihapus. Jika kamu meninggalkan situs ini tanpa mengubah pengaturan atau memulai game baru, tidak akan ada data yang tersimpan di perangkatmu",
+		"controls": {
+			"next": "Lanjut",
+			"graphics": "Tampilkan / sembunyikan teks",
+			"back": "Kembali, tampilkan / sembunyikan menu",
+			"bg_move": "Geser gambar latar",
+			"auto_play": "Auto-play",
+			"page_nav": "Pindah ke halaman berikutnya / sebelumnya",
+			"history": "Buka Riwayat",
+			"flowchart": "Buka Flowchart",
+			"load": "Buka panel muat",
+			"save": "Buka panel simpan",
+			"q_save": "Simpan cepat",
+			"q_load": "Muat cepat",
+			"config": "Buka panel pengaturan",
+			"_hold": "tahan",
+			"_layer-text": "saat teks ditampilkan",
+			"_layer-graphics": "dalam mode grafis",
+			"_layer-menu": "saat menu terbuka"
+		}
+	},
+	"endings": {
+		"normal": "Normal",
+		"good": "Good",
+		"true": "True",
+		"osiete": "Ajari aku, Ciel-sensei!"
+	},
+	"saves": {
+		"title-load": "Muat",
+		"title-save": "Simpan",
+		"create": "Save baru",
+		"empty": "Tidak ada data save.",
+		"import": "Impor file save?",
+		"export": "Ekspor",
+		"delete": "Hapus",
+		"delete-warning": "Yakin ingin menghapus save ini?",
+		"overwrite-warning": "Yakin ingin menimpa save ini?",
+		"quick-save": "Simpan Cepat",
+		"local-storage-warning": "File save dan pengaturan disimpan di browser, dan bisa saja dihapus browser setelah lama tidak digunakan. Ekspor datamu secara berkala.",
+		"local-storage-last-export": "Terakhir kali ekspor data lengkap: %0"
+	},
+	"game": {
+		"skip-viewed": "Kamu sudah pernah melihat adegan ini.",
+		"skip-hcontent": "Bagian ini mengandung konten dewasa.",
+		"skip-prompt": "Mau dilewati?",
+		"toast-qsave": "Progres sudah disimpan",
+		"toast-qload": "Progres dipulihkan",
+		"toast-load-success": "Datamu sudah dimuat",
+		"toast-load-fail": "Gagal memuat data",
+		"toast-save-fail": "Gagal menyimpan data",
+		"toast-autoplay-stop": "Auto-play dihentikan"
+	},
+	"menu": {
+		"graphics": "Grafis",
+		"history": "Riwayat",
+		"save": "Simpan",
+		"load": "Muat",
+		"config": "Pengaturan",
+		"auto-play": "Auto-Play",
+		"ffw": "Percepat",
+		"title": "Judul",
+		"q-save": "Simpan cepat",
+		"q-load": "Muat cepat",
+		"copy-scene-url": "Bagikan adegan"
+	},
+	"history": {
+		"load-warning": "Kembali ke adegan ini? Progres yang belum disimpan setelah titik ini akan hilang",
+		"load": "Muat",
+		"skipped": "Adegan %0 dilewati."
+	},
+	"characters": {
+		"aki": "Akiha",
+		"ark": "Arcueid",
+		"cel": "Ciel",
+		"his": "Hisui",
+		"koha": "Kohaku",
+		"others": "Lainnya"
+	},
+	"plus_disc": {
+		"desc": [
+			"PLUS-DISC adalah fan disc berisi cerita pendek dan bonus, pertama kali dirilis tahun 2001.",
+			"Catatan: Sebaiknya baca Tsukihime dulu."
+		],
+		"viewed": "Dilihat",
+		"gallery": "Galeri",
+		"scenes": "Adegan"
+	},
+	"yes": "Ya",
+	"no": "Tidak",
+	"ok": "Oke",
+	"back": "Kembali",
+	"close": "Tutup",
+	"hint-confirm": "Konfirmasi",
+	"hint-navigate": "Navigasi",
+	"later": "Nanti"
+}
