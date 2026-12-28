@@ -1,21 +1,854 @@
 {
-	"scenario": {
-		"days": [
-			"Hari ke-1 | 21 Oktober (Kamis)",
-			"Hari ke-2 | 22 Oktober (Jumat)",
-			"Hari ke-3 | 23 Oktober (Sabtu)",
-			"Hari ke-4 | 24 Oktober (Minggu)",
-			"Hari ke-5 | 25 Oktober (Senin)",
-			"Hari ke-6 | 26 Oktober (Selasa)",
-			"Hari ke-7 | 27 Oktober (Rabu)",
-			"Hari ke-8 | 28 Oktober (Kamis)",
-			"Hari ke-9 | 29 Oktober (Jumat)",
-			"Hari ke-10 | 30 Oktober (Sabtu)",
-			"Hari ke-11 | 31 Oktober (Minggu)",
-			"Hari ke-12 | 1 November (Senin)",
-			"Hari ke-13 | 2 November (Selasa)"
-		],
-		"dead-end": "Dead end",
-		"osiete": "Pelajaran Ciel"
-	}
+  "scripts-dir": "./scenes",
+  "images": {
+    "words": {
+      "end": "#ffffff$b`[right][noline][color=black][font=serif]TAMAT`",
+      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Selesai`",
+      "pd_fin": "#000000$b`[right][noline][font=serif]Selesai`",
+      "pd_genshi": "#000000$b`[right][noline][font=serif][u]Cerita Pendek/Aliansi Mata Ilusi`",
+      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]Teh Bulan`",
+      "pd_one_a": "#000000$c`[center][noline][font=serif]Hari Pertama/1`",
+      "pd_one_b": "#000000$c`[center][noline][font=serif]Hari Pertama/2`",
+      "pd_two": "#000000$c`[center][noline][font=serif]Hari Kedua`",
+      "pd_three": "#000000$c`[center][noline][font=serif]Hari Ketiga`"
+    },
+    "dir": {
+      "tachi/osiete": "./"
+    }
+  },
+  "scenario": {
+    "days": [
+      "[i]Hari ke-1 | 21 Oktober (Kam.)",
+      "[i]Hari ke-2 | 22 Oktober (Jum.)",
+      "[i]Hari ke-3 | 23 Oktober (Sab.)",
+      "[i]Hari ke-4 | 24 Oktober (Min.)",
+      "[i]Hari ke-5 | 25 Oktober (Sen.)",
+      "[i]Hari ke-6 | 26 Oktober (Sel.)",
+      "[i]Hari ke-7 | 27 Oktober (Rab.)",
+      "[i]Hari ke-8 | 28 Oktober (Kam.)",
+      "[i]Hari ke-9 | 29 Oktober (Jum.)",
+      "[i]Hari ke-10 | 30 Oktober (Sab.)",
+      "[i]Hari ke-11 | 31 Oktober (Min.)",
+      "[i]Hari ke-12 | 1 November (Sen.)",
+      "[i]Hari ke-13 | 2 November (Sel.)"
+    ],
+    "routes": {
+      "aki": {
+        "03a": "[b][i]3 / Dorongan Pembalikan III",
+        "03b": "[b][i]3 / Tanda Ciuman Gelap",
+        "04a": "[b][i]4 / Luka Gelap I",
+        "05a": "[b][i]5 / Mimpi Sunyi",
+        "06a": "[b][i]6 / Mimpi Mendalam",
+        "07a": "[b][i]7 / Luka Gelap II",
+        "08a": "[b][i]8 / Mimpi Sore",
+        "09a": "[b][i]9 / Iblis Pengisap Darah",
+        "10a": "[b][i]10 / Malam Terik",
+        "11a": "[b][i]11 / Teleskop",
+        "12a": "[b][i]12 / Penutup",
+        "13a": "[b][i]Tidur Siang di Sore Hari",
+        "13b": "[b][i]Burung Pengicau Jauh"
+      },
+      "ark": {
+        "01a": "[b][i]1 / Dorongan Reaksioner I",
+        "02a": "[b][i]2 / Dorongan Reaksioner II",
+        "03a": "[b][i]3 / Monster Hitam I",
+        "04a": "[b][i]4 / Monster Hitam II",
+        "05a": "[b][i]5 / Luka Dosa Biru",
+        "06a": "[b][i]6 / Mata Persepsi Kematian I",
+        "07a": "[b][i]7 / Mata Persepsi Kematian II",
+        "08a": "[b][i]8 / Kematian.",
+        "09a": "[b][i]9 / Bulan Merah Vermillion I",
+        "10a": "[b][i]10 / Bulan Merah Vermillion II",
+        "11a": "[b][i]11 / Malam Buas",
+        "11b": "Krim",
+        "12a": "[b][i]12 / Dunia Bulan",
+        "13a": "Tsukihime",
+        "13b": "[b][i]Bulan Saat Fajar"
+      },
+      "cel": {
+        "05a": "[b][i]5 / Sisa Merah",
+        "06a": "[b][i]6 / Busur di Langit I",
+        "07a": "[b][i]7 / Busur di Langit II",
+        "08a": "[b][i]8 / (Kematian).",
+        "09a": "[b][i]9 / Kulit Tonggeret yang Terlepas",
+        "09b": "[b][i]9 / DNM",
+        "10a": "[b][i]10 / Sisa Merah II",
+        "11a": "[b][i]11 / Fatamorgana",
+        "11b": "[b][i]11 / Insomnia",
+        "12a": "[b][i]12 / Batu Tanpa Akhir",
+        "13a": "[b][i]Biru Siang Hari",
+        "13b": "[b][i]Matahari"
+      },
+      "his": {
+        "04a": "[b][i]4 / Taman Buaian",
+        "05a": "[b][i]5 / Pembunuh I",
+        "06a": "[b][i]6 / Pembunuh II",
+        "07a": "[b][i]7 / Goresan Transparan",
+        "07b": "[b][i]7 / Shikiller",
+        "08a": "[b][i]8 / “Death”.",
+        "09a": "[b][i]9 / Tubuh Terbakar I",
+        "10a": "[b][i]10 / Tubuh Terbakar II",
+        "11a": "[b][i]11 / Tubuh Terbakar III",
+        "12a": "[b][i]12 / Lamunan",
+        "13a": "[b][i]13 / Kepompong Emas",
+        "14a": "[b][i]Bulan Tengah Hari",
+        "14b": "[b][i]Mimpi Sinar Matahari"
+      },
+      "koha": {
+        "05a": "[b][i]5 / Cain I",
+        "06a": "[b][i]6 / Cain II",
+        "06b": "[b][i]6 / Penglihatan Masa Depan, Kematian Masa Depan",
+        "07a": "[b][i]7 / Kejahatan di Setiap Sudut I",
+        "08a": "[b][i]8 / Kejahatan di Setiap Sudut II",
+        "09a": "[b][i]9 / Origami",
+        "10a": "[b][i]10 / Gumpalan Rambut",
+        "11a": "[b][i]11 / Nanaya",
+        "12a": "[b][i]MIMPI SINAR MATAHARI"
+      },
+      "others": {
+        "pro": "[b][i]prolog",
+        "epi": "[i]epilog"
+      }
+    },
+    "scenes": {
+      "openning": "[b][i]Prolog - Bulan Kaca",
+      "eclipse": "[b][i]Epilog",
+      "ending": "[b][i]Kredit"
+    },
+    "dead-end": "Akhir Buntu",
+    "osiete": "Pelajaran Ciel"
+  },
+  "credits": [
+    {
+      "center": [
+        "[center][font=serif]Perencanaan / [left=15]Takeuchi Takashi",
+        "[center][font=serif][hide]Perencanaan / [/][left=15]Nasu Kinoko"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif]Kreator / Penulis Skenario / Programmer Skenario /",
+        "[right][font=serif]Nasu Kinoko"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Asisten Pemrograman Skenario/[hide]OKSG",
+        "[right][font=serif]OKSG"
+      ]
+    },
+    {
+      "center": [
+        "",
+        "[right][font=serif]Desain Karakter / Ilustrator Asli / CG /",
+        "[right][font=serif]Takeuchi Takashi"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Asisten CG / [hide]Fumicchi",
+        "[right][font=serif]Fumicchi"
+      ]
+    },
+    {
+      "center": [
+        "[center][font=serif]Latar Belakang / [left=15]",
+        "[center][font=serif][hide]Latar Belakang / [/][left=15]Kuki Mamoru",
+        "[center][font=serif][hide]Latar Belakang / [/][left=15]Takeuchi Takashi"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif]Pemrograman / Latar /",
+        "[center][font=serif]Seibei"
+      ]
+    },
+    {
+      "top": [
+        "[left][font=serif]Komposer / Aransemen / Efek Suara",
+        "[center][font=serif]KEITA HAGA"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Ucapan Terima Kasih / [left=8/]",
+        "[right][font=serif][left=8]Takahashi Naoki",
+        "[right][font=serif][left=8]B46"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Ucapan Terima Kasih / [left=8/]",
+        "[right][font=serif][left=8]OKSG",
+        "[right][font=serif][left=8]SUBTLE",
+        "[right][font=serif][left=8]Kirihara Kojima",
+        "[right][font=serif][left=8]Hayashi Youko",
+        "[right][font=serif][size=80%](Gelar Tidak Dicantumkan)"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Penguji Permainan /[left=3/][left=12]Uetsugi Hiroyoshi",
+        "[right][font=serif][left=12]EDF Sakata",
+        "[right][font=serif][left=12]K-1",
+        "[right][font=serif][left=12]Shiten",
+        "[right][font=serif][left=12]Derocchi",
+        "[right][font=serif][left=12]NOCKy"
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Penguji Permainan /[left=3/][left=12]B46",
+        "[right][font=serif][left=12]Mikage",
+        "[right][font=serif][left=12]Yamaguchi Tarou",
+        "[right][font=serif][left=12]Yamazaki Seiji",
+        "",
+        ""
+      ]
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Penguji Permainan /[left=15]",
+        "[right][font=serif]ALL TYPE-MOON STAFF",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "center": "[center][font=serif]Sutradara Game /[left=3/]Nasu Kinoko"
+    },
+    {
+      "center": "[center][font=serif]Direktur Produksi /[left=3/]Takeuchi Takashi"
+    },
+    {
+      "center": "[center][font=serif][left=5/]Diproduksi oleh /[left=3/]TYPE-MOON"
+    },
+    {
+      "center": "[center][font=serif][left=5/]Versi bahasa Inggris /[left=3/]mirror moon",
+      "delay": 4300
+    },
+    {
+      "center": [
+        "[left][font=serif]Pemrograman /[left=1/]chendo",
+        ""
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "",
+        "",
+        "[center][font=serif][left=12]Penerjemahan /[/][left=8]AstCd2",
+        "[center][font=serif][left=12/][left=8]Ryuusoul",
+        "[center][font=serif][left=12/][left=8]TakaJun",
+        "[center][font=serif][left=12/][left=8]tjm"
+      ],
+      "delay": 4300
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Additional Penerjemahan /[left=12]",
+        "[right][font=serif][left=8]chendo",
+        "[right][font=serif][left=8]Connor",
+        "[right][font=serif][left=8]Sheep Mafia"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "[center][font=serif][left=10]Penyuntingan /[/][left=8]Ryuusoul",
+        "[center][font=serif][left=10/][left=8]TakaJun"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "",
+        "[center][font=serif][left=10]Pemeriksaan Naskah /[/][left=8]Fuyutski",
+        "[center][font=serif][left=10/][left=8]Kuritsuchanrin",
+        "[center][font=serif][left=10/][left=8]LrdDimwit"
+      ],
+      "delay": 4300
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Additional Pemeriksaan Naskah /[/][left=13]",
+        "[right][font=serif][left=10]Byrnedhead",
+        "[right][font=serif][left=10]Einherjar",
+        "[right][font=serif][left=10]EVILONE",
+        "[right][font=serif][left=10]OrganGrinder",
+        "[right][font=serif][left=10]Sheep Mafia",
+        "[right][font=serif][left=10]tjm"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "[center][font=serif][left=12]Image Penyuntingan /[/][left=8]Nichigo[/][left=12/]",
+        "[center][font=serif][left=12/][left=8]puKKa[/][left=12/]"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "[center][font=serif][left=20]Non-Ero Penyuntingan /",
+        "[center][font=serif][left=10/][left=10]Message"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "",
+        "[center][font=serif][left=25]Non-Ero Image Penyuntingan /",
+        "[center][font=serif][left=15/][left=10]DarkJedi2"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "",
+        "[center][font=serif][left=12]Non-Ero Pemeriksaan Naskah /[/][left=8]cyanoacry[/][left=12/]",
+        "[center][font=serif][left=12/][left=8]DarkJedi2[/][left=12/]",
+        "[center][font=serif][left=12/][left=8]sebasdoes[/][left=12/]",
+        "[center][font=serif][left=12/][left=8]TareJay[/][left=12/]"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "[center][font=serif][left=18]Manajemen Proyek Beta /[/][left=8]chendo",
+        "[center][font=serif][left=18/][left=8]Message",
+        "[center][font=serif][left=18/][left=8]Ryuusoul"
+      ],
+      "delay": 4300
+    },
+    {
+      "top": [
+        "[center][font=serif][left=12]Pengujian Beta /[/][size=80%][left=12]Arturias[/][left=12]Message",
+        "[center][font=serif][left=12/][size=80%][left=12]Choco[/][left=12]Misuzu",
+        "[center][font=serif][left=12/][size=80%][left=12]Connor[/][left=12]MJPByron",
+        "[center][font=serif][left=12/][size=80%][left=12]cyanoacry[/][left=12]NegativeZero",
+        "[center][font=serif][left=12/][size=80%][left=12]DarkJedi2[/][left=12]Omega",
+        "[center][font=serif][left=12/][size=80%][left=12]Drakenavarone[/][left=12]Radical R",
+        "[center][font=serif][left=12/][size=80%][left=12]DrmChsr0[/][left=12]RhoSangJin",
+        "[center][font=serif][left=12/][size=80%][left=12]enthrop[/][left=12]RoyalKnight",
+        "[center][font=serif][left=12/][size=80%][left=12]Gaudeamus[/][left=12]Ryuusoul",
+        "[center][font=serif][left=12/][size=80%][left=12]Heretic Kazuma[/][left=12]sebasdoes",
+        "[center][font=serif][left=12/][size=80%][left=12]koko775[/][left=12]TareJay",
+        "[center][font=serif][left=12/][size=80%][left=12]litghost[/][left=12]TakaJun",
+        "[center][font=serif][left=12/][size=80%][left=12]MHOOO[/][left=12]Velocity7"
+      ],
+      "delay": 8600
+    },
+    {
+      "center": "[center][font=serif]Rekayasa Rilis /[left=3/]Message",
+      "delay": 4300
+    },
+    {
+      "top": [
+        "[left][font=serif]Ucapan Terima Kasih /",
+        "",
+        "[center][font=serif][left=40]insani",
+        "[center][font=serif][left=40]Ogapee",
+        "[center][font=serif][left=5/][left=35]atas kerja luar biasa mereka pada ONScripter",
+        "",
+        "[center][font=serif][left=40]TheXev",
+        "[center][font=serif][left=5/][left=35]atas pekerjaan dasar pemrograman awalnya",
+        "",
+        "[center][font=serif][left=40]Kawatori Shinji",
+        "[center][font=serif][left=5/][left=35]atas pengujian kandidat rilis",
+        "",
+        "[center][font=serif][left=40]Shirakani and the whole alpha test crew"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": "[center][font=serif]Terima kasih telah bermain",
+      "delay": 4300
+    },
+    {
+      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON Hak cipta dilindungi.",
+      "delay": 21500,
+      "bg": "#ffffff"
+    }
+  ],
+  "plus_disc_scenario": {
+    "pd_alliance": "Aliansi Mata Ilusi",
+    "pd_geccha": "Geccha",
+    "pd_geccha2": "Geccha 2",
+    "pd_experiment": "Teater Eksperimental Karya Terbaik Kinoko"
+  },
+  "choices": {
+    "f20": [
+      "1. Tinggal beberapa menit lagi sebelum wali kelas masuk. Aku harus segera ke sana.",
+      "2. …… Aku penasaran, jadi akan kulihat sebentar."
+    ],
+    "f21": [
+      "1. Keluar ke koridor untuk memikirkannya.",
+      "2. Pergi makan di kantin.",
+      "3. Makan siang di kelas."
+    ],
+    "f22": [
+      "1. Makan siang di kelas.",
+      "2. Pergi makan di kantin.",
+      "3. Keluar ke koridor untuk memikirkannya."
+    ],
+    "f31": [
+      "1. Menenangkan diri, lalu kembali ke kediaman.",
+      "2. Tetap di sekolah sedikit lebih lama."
+    ],
+    "f201": [
+      "1. Tentang adik perempuanku, Akiha.",
+      "2. Tentang gadis ceria itu.",
+      "3. Tentang gadis di dekat jendela."
+    ],
+    "f42": [
+      "1. Pergi ke ruang keluarga dan berbicara dengan Akiha.",
+      "2. Tetap di kamarku.",
+      "3. Pergi menonton TV di kamar Kohaku-san."
+    ],
+    "f46": [
+      "1. Pergi memeriksanya.",
+      "2. Pergi tidur."
+    ],
+    "f183": [
+      "1. …… Kembali ke kediaman.",
+      "2. …… Tetap menunggu."
+    ],
+    "f184": [
+      "1. …… Tetap menunggu.",
+      "2. …… Kembali ke kediaman."
+    ],
+    "f185": [
+      "1. …… Tetap menunggu.",
+      "2. …… Kembali ke kediaman."
+    ],
+    "f189": [
+      "1. Bergegas ke gang yang sama seperti tadi malam.",
+      "2. …… Menunggu di taman ini.",
+      "3. Pergi ke kamar Arcueid."
+    ],
+    "f284": [
+      "1. Kohaku-san menghalangi.",
+      "2. Seperti yang Kohaku-san katakan."
+    ],
+    "f365": [
+      "1. Sayap timur, lantai satu.",
+      "2. Sayap barat, lantai satu.",
+      "3. Sayap timur, lantai dua.",
+      "4. Sayap barat, lantai dua."
+    ],
+    "f370": [
+      "1. Melepas kacamataku dan bersiap untuk membunuh.",
+      "2. Pertama, aku harus menjauhkan kami dari kamar Akiha."
+    ],
+    "f194": [
+      "1. Meski sia-sia, aku akan mencari Arcueid.",
+      "2. Menerimanya dan kembali ke kediaman.",
+      "3. Kalau memang begini keadaannya, aku akan mencari Roa sendiri."
+    ],
+    "f292": [
+      "1. Tidak, aku harus menyuruh Kohaku-san pergi.",
+      "2. …… Biarkan saja dia meninggalkan makanan di sini."
+    ],
+    "f295": [
+      "1. …… Aku tak boleh membiarkannya melihatku seperti ini.",
+      "2. …… Tapi, aku tetap ingin mendengar suaranya."
+    ],
+    "f297": [
+      "1. Kabur ke depan.",
+      "2. Kabur ke belakang."
+    ],
+    "f299": [
+      "1. …… Lepaskan kacamataku.",
+      "2. …… Jangan lepaskan kacamataku."
+    ],
+    "f302": [
+      "1. Aku suka penampilan alami Senpai.",
+      "2. Senpai bukan Senpai kalau tidak memakai kacamatanya!"
+    ],
+    "f375": [
+      "1. Kejar dia sekarang juga.",
+      "2. Tarik napas, tenangkan diri, lalu kejar dia."
+    ],
+    "f378": [
+      "1. …… Berhenti.",
+      "2. …… Aku tak akan tertipu oleh kata-katanya."
+    ],
+    "f380": [
+      "1. …… Susul Akiha.",
+      "2. …… Aku tak sanggup."
+    ],
+    "f381": [
+      "1. …… Tepati janjiku.",
+      "2. …… Aku tak bisa melakukan itu."
+    ],
+    "f383": [
+      "1. …… Kembalikan kehidupan ini kepada Akiha.",
+      "2. …… Aku tak bisa melakukan itu."
+    ],
+    "f52": [
+      "1. Aku akan menepati janjiku.",
+      "2. Aku tak akan pernah melupakan Arcueid."
+    ],
+    "f307": [
+      "1. Patuhi Arcueid.",
+      "2. Jangan patuhi Arcueid."
+    ],
+    "f405": [
+      "1. Buka kuncinya.",
+      "2. …… Kenapa tadi aku mengunci pintunya?"
+    ],
+    "f409": [
+      "1. Panggil nama Akiha.",
+      "2. Panggil nama Kohaku."
+    ],
+    "f416": [
+      "1. Temui Kohaku-san.",
+      "2. Selidiki kamar Makihisa."
+    ],
+    "f419": [
+      "1. …… Pergi melihat ke luar.",
+      "2. Langsung kembali ke kamarku."
+    ],
+    "f425": [
+      "1. [line=4]Bunuh dia sekarang.",
+      "2. [line=4]Mundur dulu untuk sementara."
+    ],
+    "f427": [
+      "1. …… Bunuh dia sebelum dia menyadari keberadaanku.",
+      "2. …… Tunggu sampai dia lewat, lalu serang dari belakang."
+    ],
+    "f51": [
+      "1. Sapa Akiha.",
+      "2. Sapa Kohaku-san.",
+      "3. Sapa mereka berdua."
+    ],
+    "f57": [
+      "1. Di ruang kelas.",
+      "2. Pergi ke kantin.",
+      "3. Pergi ke ruang upacara minum teh."
+    ],
+    "f65": [
+      "1. Ini hanya mimpi buruk.",
+      "2. Ini, tanpa diragukan lagi, adalah kenyataan yang kuciptakan dengan tanganku sendiri."
+    ],
+    "f204": [
+      "1. Sapa Akiha.",
+      "2. Sapa Kohaku-san.",
+      "3. Sapa mereka berdua."
+    ],
+    "f205": [
+      "1. Sapa Akiha.",
+      "2. Sapa Kohaku-san.",
+      "3. Sapa mereka berdua."
+    ],
+    "f206": [
+      "1. Tanyakan tentang Yumizuka Satsuki.",
+      "2. …… Duduk saja dalam diam."
+    ],
+    "f210": [
+      "1. Ciel-senpai benar.",
+      "2. …… Tidak, aku benar-benar sedang tidak enak badan."
+    ],
+    "f212": [
+      "1. Temui Hisui.",
+      "2. Bantu Kohaku-san.",
+      "3. Tetap di kamarku."
+    ],
+    "f211": [
+      "1. Pergi melihatnya.",
+      "2. Jangan pergi melihatnya."
+    ],
+    "f69": [
+      "1. Bicarakan Akiha.",
+      "2. Bicarakan Kohaku-san.",
+      "3. Bicarakan kediaman."
+    ],
+    "f75": [
+      "1. …… Aku akan bekerja sama.",
+      "2. Tidak, aku tidak akan bekerja sama.",
+      "3. Cari cara untuk melarikan diri."
+    ],
+    "f80": [
+      "1. Pada akhirnya, aku memang harus melarikan diri.",
+      "2. …… Meski begitu, aku tak bisa meninggalkannya sendirian."
+    ],
+    "f81": [
+      "1. …… Baiklah, tapi sebentar saja.",
+      "2. …… Tidak. Perasaanku tidak enak tentang ini."
+    ],
+    "f84": [
+      "1. Kurasa aku akan kembali ke kediaman.",
+      "2. Kurasa aku akan kembali ke hotel."
+    ],
+    "f88": [
+      "1. [line=3]Aku harus memeriksa apa yang terjadi di luar.",
+      "2. Untuk sekarang, aku akan tetap di dalam kamar dan berjaga-jaga."
+    ],
+    "f235": [
+      "1. Cari Yumizuka.",
+      "2. Cari di sekitar sekolah.",
+      "3. Cari di sekitar kota."
+    ],
+    "f240": [
+      "1. Pergi mencari Yumizuka.",
+      "2. Aku tak bisa melakukan sesuatu yang sebegitu berbahayanya."
+    ],
+    "f242half": [
+      "1. Aku menyukainya.",
+      "2. Aku membencinya.",
+      "3. Aku tak bisa menjawabnya."
+    ],
+    "f94": [
+      "1. Aku ingin menolak, tapi[line=3]",
+      "2. Tidak, mana mungkin aku bisa menghadapi monster seperti itu."
+    ],
+    "f97": [
+      "1. Menerjang ke arah Nrvnqsr.",
+      "2. …… Tidak, masih terlalu dini."
+    ],
+    "f98": [
+      "1. Aku ingin menolak, tapi[line=3]",
+      "2. Tidak, mana mungkin aku bisa menghadapi monster seperti itu."
+    ],
+    "f99": [
+      "1. Menerjang ke arah Nrvnqsr.",
+      "2. …… Masih terlalu dini."
+    ],
+    "f101": [
+      "1. Untuk sekarang, aku akan menahan diri dan menunggu kesempatan.",
+      "2. Aku harus menghancurkan tubuh utamanya."
+    ],
+    "f305": [
+      "1. Tidak, aku benar-benar tidak berminat.",
+      "2. Tentu saja aku setuju."
+    ],
+    "f306": [
+      "1. Tidak, aku benar-benar tidak berminat.",
+      "2. Tentu saja aku setuju."
+    ],
+    "f303": [
+      "1. Tanyakan kenapa dia pindah ke sekolah ini.",
+      "2. …… Sebaiknya aku memperkenalkan Arihiko.",
+      "3. Apa dia tadi berpura-pura polos?"
+    ],
+    "f317": [
+      "1. Pergi membantu Kohaku-san.",
+      "2. Pergi membantu Hisui."
+    ],
+    "f108": [
+      "1. Aku tak bisa menjelaskan situasinya, jadi setidaknya aku akan meminta maaf.",
+      "2. Aku tak bisa menjelaskan situasinya, jadi aku akan berbohong sebisaku.",
+      "3. Tidak, sebaiknya aku mengatakan yang sebenarnya."
+    ],
+    "f112": [
+      "1. …… Pergi ke kota dan mencarinya.",
+      "2. Melamun di ruang kelas.",
+      "3. Langsung kembali ke kediaman dan beristirahat."
+    ],
+    "f116a": [
+      "1. Mungkin Arcueid.",
+      "2. Mungkin Ciel-Senpai.",
+      "3. Mungkin Akiha.",
+      "4. Mungkin Hisui.",
+      "5. Mungkin Kohaku-san."
+    ],
+    "f200": [
+      "1. Aku akan meminta maaf.",
+      "2. Coba mengelabui dia.",
+      "3. Katakan yang sebenarnya."
+    ],
+    "f222": [
+      "1. …… Tidak, pasti orang lain.",
+      "2. Tanyakan tentang tadi malam."
+    ],
+    "f225": [
+      "1. Baiklah, aku akan makan.",
+      "2. Baiklah, aku tidak akan makan."
+    ],
+    "f230": [
+      "1. Tidak. Aku menolak melakukan hal yang memalukan seperti itu.",
+      "2. Terserah. Aku akan mengangguk saja."
+    ],
+    "f325": [
+      "1. Tanyakan kenapa dia pindah ke sekolah ini.",
+      "2. …… Sebaiknya aku memperkenalkan Arihiko.",
+      "3. Apa dia tadi berpura-pura polos?"
+    ],
+    "f329": [
+      "1. Pulang sendirian.",
+      "2. Pergi ke ruang kelas Akiha."
+    ],
+    "f334": [
+      "1. Pergi ke ruang keluarga.",
+      "2. Pergi ke bangunan terpisah.",
+      "3. Tetap di sini sampai waktu makan malam."
+    ],
+    "f338": [
+      "1. Pergi ke bangunan terpisah.",
+      "2. Langsung tidur saja."
+    ],
+    "f386": [
+      "1. Temui Hisui.",
+      "2. Bantu Kohaku-san.",
+      "3. Pergi ke kamar Akiha."
+    ],
+    "f129": [
+      "1. Aku akan keluar ke koridor dan berbicara dengannya.",
+      "2. Tidak, sepertinya itu bukan urusanku, jadi aku akan mengawasi dari sini saja.",
+      "3. Ada kesempatan! Aku akan mengejutkannya dari belakang!"
+    ],
+    "f135": [
+      "1. Mencari Arcueid tanpa tujuan.",
+      "2. Kembali ke kediaman."
+    ],
+    "f244": [
+      "1. Ya, aku akan pergi ke kantin bersama Arihiko.",
+      "2. Tidak, meskipun dia membenciku, aku akan menemui Senpai."
+    ],
+    "f249": [
+      "1. Kembali ke kediaman.",
+      "2. Pergi ke ruang upacara minum teh.",
+      "3. Pergi ke kota."
+    ],
+    "f256": [
+      "1. Aku tak bisa meninggalkan Arcueid sendirian.",
+      "2. Senpai sangat berarti bagiku."
+    ],
+    "f343": [
+      "1. Tenangkan diri sebentar, lalu pergi ke ruang keluarga.",
+      "2. Aku baik-baik saja, jadi aku akan pergi ke ruang keluarga.",
+      "3. Sebaiknya aku beristirahat sedikit lebih lama."
+    ],
+    "f347": [
+      "1. Seragam Akiha yang sekarang lebih cocok untuknya.",
+      "2. Seragam sekolah kita lebih cocok untuknya."
+    ],
+    "f350": [
+      "1. Pergi membantu Hisui.",
+      "2. Pergi membantu Kohaku-san."
+    ],
+    "f391": [
+      "1. Bicarakan hal itu dengannya.",
+      "2. Jangan membicarakan hal itu dengannya."
+    ],
+    "f394": [
+      "1. Pergi ke kamar ayah.",
+      "2. Tetap di kamarku."
+    ],
+    "f395": [
+      "1. Pergi ke kota pada malam hari.",
+      "2. Jangan tidur dan tunggu sampai pagi."
+    ],
+    "f143": [
+      "1. Sebaiknya aku mencairkan suasana dengan sapaan ceria.",
+      "2. Aku tak akan melakukan hal bodoh, jadi sapa dia seperti biasa saja.",
+      "3. Tidak, tidak. Sekarang yang bisa kulakukan hanyalah meminta maaf."
+    ],
+    "f149": [
+      "1. Pergi ke halaman sekarang.",
+      "2. Berharap dia tidak melakukan apa-apa sampai pelajaran selesai.",
+      "3. Terserah. Aku akan mengabaikannya."
+    ],
+    "f153": [
+      "1. Meski begitu, aku akan mengatakan yang sebenarnya kepada Hisui.",
+      "2. Tidak, aku tak boleh membiarkan siapa pun mengetahuinya."
+    ],
+    "f260": [
+      "1. Tidak, ayo pergi ke ruang keluarga.",
+      "2. Lebih penting lagi, aku harus pergi ke sekolah."
+    ],
+    "f267": [
+      "1. Katakan terus terang.",
+      "2. Katakan dengan tenang."
+    ],
+    "f353": [
+      "1. Meski begitu, setidaknya aku bisa mengucapkan selamat pagi kepada Akiha.",
+      "2. …… Aku tak bisa. Ayo kembali ke kamarku."
+    ],
+    "f354": [
+      "1. Pergi ke ruang kelas Akiha.",
+      "2. Tidak, aku tak perlu menemuinya."
+    ],
+    "f355": [
+      "1. Pergi ke ruang kelas Akiha.",
+      "2. Tidak, aku tak perlu menemuinya."
+    ],
+    "f358": [
+      "1. Bicarakan tadi malam dengan Ciel.",
+      "2. …… Itu hanya akan membuang-buang waktu."
+    ],
+    "f399": [
+      "1. Minta Kohaku-san membuatkan sesuatu.",
+      "2. Minta Hisui membuatkan sesuatu."
+    ],
+    "f402": [
+      "1. …… Ini saja sama sekali tidak cukup.",
+      "2. …… Aku sudah bisa bergerak lagi, jadi sebaiknya aku berterima kasih kepadanya."
+    ],
+    "f159": [
+      "1. …… Ikuti perkataan Akiha.",
+      "2. Tidak, aku harus memaksakan diri untuk menemui Arcueid."
+    ],
+    "f361": [
+      "1. …… Pergi dan tentukan nasibku sendiri.",
+      "2. Tidak, aku akan tetap di kediaman."
+    ],
+    "f162": [
+      "1. …… Mau bagaimana lagi. Aku akan pergi bersama Arcueid.",
+      "2. …… Masih ada pilihan lain. Sebaiknya aku pergi ke sekolah."
+    ],
+    "f163": [
+      "1. Yah, karena kamu egois, bukan?",
+      "2. Yah, karena kamu membenciku, bukan?",
+      "3. Yah, karena kamu seorang vampir, bukan?"
+    ],
+    "f168": [
+      "1. Seperti biasa saja, ajak dia ke bioskop.",
+      "2. Dia mungkin lebih suka tempat seperti gang belakang, bukan?",
+      "3. …… Aku tidak begitu tahu, jadi untuk sekarang ayo pergi ke taman."
+    ],
+    "f172": [
+      "1. Baiklah, akan kuceritakan tentang tadi malam.",
+      "2. Kalau begitu, mari kita dengar lebih banyak tentang \"musuh\" Arcueid.",
+      "3. Yah, aku harus menanyainya tentang hobi, riwayat hidup, dan ukuran tubuhnya!"
+    ],
+    "f178": [
+      "1. Pergi ke apartemen Arcueid.",
+      "2. Cari di kawasan pertokoan.",
+      "3. …… Mungkin di sekolah?"
+    ],
+    "f180": [
+      "1. Aku tak bisa melakukan sesuatu yang tidak dia inginkan.",
+      "2. Aku hanya… menginginkannya, itu saja."
+    ],
+    "f273": [
+      "1. Tunggu di sini.",
+      "2. Pergi ke ruang kelas.",
+      "3. Pergi ke belakang sekolah."
+    ],
+    "f277": [
+      "1. Melamun di ruang kelas ini.",
+      "2. …… Pergi makan siang."
+    ],
+    "f279": [
+      "1. Kurasa begitu.",
+      "2. …… Tidak, itu penting."
+    ],
+    "f362": [
+      "1. …… Aku harus tetap hidup.",
+      "2. …… Aku tak sanggup."
+    ]
+  }
 }
