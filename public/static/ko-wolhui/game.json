@@ -2,191 +2,194 @@
   "scripts-dir": "./scenes",
   "images": {
     "words": {
-      "end": "#ffffff$b`[right][noline][color=black][font=serif]END`",
-      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Fin`",
-      "pd_fin": "#000000$b`[right][noline][font=serif]Fin`",
-      "pd_genshi": "#000000$b`[right][noline][font=serif][u]한화/환시 동맹`",
-      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]월차`",
-      "pd_one_a": "#000000$c`[center][noline][font=serif]1일째/1`",
-      "pd_one_b": "#000000$c`[center][noline][font=serif]2일째/2`",
-      "pd_two": "#000000$c`[center][noline][font=serif]2일째`",
-      "pd_three": "#000000$c`[center][noline][font=serif]3일째`"
+      "end": "#ffffff$b`[right][noline][color=black][font=serif]TAMAT`",
+      "fin": "#ffffff$c`[center][noline][color=black][font=serif]Selesai`",
+      "pd_fin": "#000000$b`[right][noline][font=serif]Selesai`",
+      "pd_genshi": "#000000$b`[right][noline][font=serif][u]Cerita Pendek/Aliansi Mata Ilusi`",
+      "pd_tea": "#000000$t`[left][noline][noline][font=serif][u]Teh Bulan`",
+      "pd_one_a": "#000000$c`[center][noline][font=serif]Hari Pertama/1`",
+      "pd_one_b": "#000000$c`[center][noline][font=serif]Hari Pertama/2`",
+      "pd_two": "#000000$c`[center][noline][font=serif]Hari Kedua`",
+      "pd_three": "#000000$c`[center][noline][font=serif]Hari Ketiga`"
+    },
+    "dir": {
+      "tachi/osiete": "./"
     }
   },
   "scenario": {
     "days": [
-      "[i]1[sup]st[/sup] day | 10월 21일 (목)",
-      "[i]2[sup]nd[/sup] day | 10월 22일 (금)",
-      "[i]3[sup]rd[/sup] day | 10월 23일 (토)",
-      "[i]4[sup]th[/sup] day | 10월 24일 (일)",
-      "[i]5[sup]th[/sup] day | 10월 25일 (월)",
-      "[i]6[sup]th[/sup] day | 10월 26일 (화)",
-      "[i]7[sup]th[/sup] day | 10월 27일 (수)",
-      "[i]8[sup]th[/sup] day | 10월 28일 (목)",
-      "[i]9[sup]th[/sup] day | 10월 29일 (금)",
-      "[i]10[sup]th[/sup] day | 10월 30일 (토)",
-      "[i]11[sup]th[/sup] day | 10월 31일 (일)",
-      "[i]12[sup]th[/sup] day | 11월 1일 (월)",
-      "[i]13[sup]th[/sup] day | 11월 2일 (화)"
+      "[i]Hari ke-1 | 21 Oktober (Kam.)",
+      "[i]Hari ke-2 | 22 Oktober (Jum.)",
+      "[i]Hari ke-3 | 23 Oktober (Sab.)",
+      "[i]Hari ke-4 | 24 Oktober (Min.)",
+      "[i]Hari ke-5 | 25 Oktober (Sen.)",
+      "[i]Hari ke-6 | 26 Oktober (Sel.)",
+      "[i]Hari ke-7 | 27 Oktober (Rab.)",
+      "[i]Hari ke-8 | 28 Oktober (Kam.)",
+      "[i]Hari ke-9 | 29 Oktober (Jum.)",
+      "[i]Hari ke-10 | 30 Oktober (Sab.)",
+      "[i]Hari ke-11 | 31 Oktober (Min.)",
+      "[i]Hari ke-12 | 1 November (Sen.)",
+      "[i]Hari ke-13 | 2 November (Sel.)"
     ],
     "routes": {
       "aki": {
-        "03a": "[b][i]3 / 반전충동 III",
-        "03b": "[b][i]3 / 어두운 입술 자국",
-        "04a": "[b][i]4 / 어두운 상처 자국 I",
-        "05a": "[b][i]5 / 고요한 꿈",
-        "06a": "[b][i]6 / 가라앉은 꿈",
-        "07a": "[b][i]7 / 어두운 상처 자국 II",
-        "08a": "[b][i]8 / 낮잠의 꿈",
-        "09a": "[b][i]9 / 피를 먹는 귀신",
-        "10a": "[b][i]10 / 열대야",
-        "11a": "[b][i]11 / 망원경",
-        "12a": "[b][i]12 / 어느 종국",
-        "13a": "[b][i]따사한 낮잠",
-        "13b": "[b][i]머나먼 개개비"
+        "03a": "[b][i]3 / Dorongan Pembalikan III",
+        "03b": "[b][i]3 / Tanda Ciuman Gelap",
+        "04a": "[b][i]4 / Luka Gelap I",
+        "05a": "[b][i]5 / Mimpi Sunyi",
+        "06a": "[b][i]6 / Mimpi Mendalam",
+        "07a": "[b][i]7 / Luka Gelap II",
+        "08a": "[b][i]8 / Mimpi Sore",
+        "09a": "[b][i]9 / Iblis Pengisap Darah",
+        "10a": "[b][i]10 / Malam Terik",
+        "11a": "[b][i]11 / Teleskop",
+        "12a": "[b][i]12 / Penutup",
+        "13a": "[b][i]Tidur Siang di Sore Hari",
+        "13b": "[b][i]Burung Pengicau Jauh"
       },
       "ark": {
-        "01a": "[b][i]1 / 반전충동 I",
-        "02a": "[b][i]2 / 반전충동 II",
-        "03a": "[b][i]3 / 검은 짐승 I",
-        "04a": "[b][i]4 / 검은 짐승 II",
-        "05a": "[b][i]5 / 푸른빛 허물",
-        "06a": "[b][i]6 / 직사의 눈 I",
-        "07a": "[b][i]7 / 직사의 눈 II",
-        "08a": "[b][i]8 / 죽음.",
-        "09a": "[b][i]9 / 주홍빛 홍월 I",
-        "10a": "[b][i]10 / 주홍빛 홍월 II",
-        "11a": "[b][i]11 / 마가츠요루",
-        "11b": "[b][i]크림",
-        "12a": "[b][i]12 / 달세계",
-        "13a": "[b][i]월희",
-        "13b": "[b][i]여명의 달"
+        "01a": "[b][i]1 / Dorongan Reaksioner I",
+        "02a": "[b][i]2 / Dorongan Reaksioner II",
+        "03a": "[b][i]3 / Monster Hitam I",
+        "04a": "[b][i]4 / Monster Hitam II",
+        "05a": "[b][i]5 / Luka Dosa Biru",
+        "06a": "[b][i]6 / Mata Persepsi Kematian I",
+        "07a": "[b][i]7 / Mata Persepsi Kematian II",
+        "08a": "[b][i]8 / Kematian.",
+        "09a": "[b][i]9 / Bulan Merah Vermillion I",
+        "10a": "[b][i]10 / Bulan Merah Vermillion II",
+        "11a": "[b][i]11 / Malam Buas",
+        "11b": "Krim",
+        "12a": "[b][i]12 / Dunia Bulan",
+        "13a": "Tsukihime",
+        "13b": "[b][i]Bulan Saat Fajar"
       },
       "cel": {
-        "05a": "[b][i]5 / 주홍빛 잔재",
-        "06a": "[b][i]6 / 하늘의 활 I",
-        "07a": "[b][i]7 / 하늘의 활 II",
-        "08a": "[b][i]8 / (죽음).",
-        "09a": "[b][i]9 / 매미허물",
-        "09b": "[b][i]9 / 현병월",
-        "10a": "[b][i]10 / 주홍빛 잔재 II",
-        "11a": "[b][i]11 / 신기루",
-        "11b": "[b][i]11 / 불면증",
-        "12a": "[b][i]12 / 불면증",
-        "13a": "[b][i]태양",
-        "13b": "[b][i]백일의 벽천"
+        "05a": "[b][i]5 / Sisa Merah",
+        "06a": "[b][i]6 / Busur di Langit I",
+        "07a": "[b][i]7 / Busur di Langit II",
+        "08a": "[b][i]8 / (Kematian).",
+        "09a": "[b][i]9 / Kulit Tonggeret yang Terlepas",
+        "09b": "[b][i]9 / DNM",
+        "10a": "[b][i]10 / Sisa Merah II",
+        "11a": "[b][i]11 / Fatamorgana",
+        "11b": "[b][i]11 / Insomnia",
+        "12a": "[b][i]12 / Batu Tanpa Akhir",
+        "13a": "[b][i]Biru Siang Hari",
+        "13b": "[b][i]Matahari"
       },
       "his": {
-        "04a": "[b][i]4 / 요람의 뜰",
-        "05a": "[b][i]5 / 살인귀 (殺人鬼) I",
-        "06a": "[b][i]6 / 살인귀 (殺人鬼) II",
-        "07a": "[b][i]7 / 비치는 손톱 자국",
-        "07b": "[b][i]7 / 살인귀 (殺人貴)",
-        "08a": "[b][i]8 / 「죽음」.",
-        "09a": "[b][i]9 / 불타는 몸 I",
-        "10a": "[b][i]10 / 불타는 몸 II",
-        "11a": "[b][i]11 / 불타는 몸 III",
-        "12a": "[b][i]12 / 백일몽",
-        "13a": "[b][i]13 / 금색 고치",
-        "14a": "[b][i]한낮의 달",
-        "14b": "[b][i]햇볕의 꿈"
+        "04a": "[b][i]4 / Taman Buaian",
+        "05a": "[b][i]5 / Pembunuh I",
+        "06a": "[b][i]6 / Pembunuh II",
+        "07a": "[b][i]7 / Goresan Transparan",
+        "07b": "[b][i]7 / Shikiller",
+        "08a": "[b][i]8 / “Death”.",
+        "09a": "[b][i]9 / Tubuh Terbakar I",
+        "10a": "[b][i]10 / Tubuh Terbakar II",
+        "11a": "[b][i]11 / Tubuh Terbakar III",
+        "12a": "[b][i]12 / Lamunan",
+        "13a": "[b][i]13 / Kepompong Emas",
+        "14a": "[b][i]Bulan Tengah Hari",
+        "14b": "[b][i]Mimpi Sinar Matahari"
       },
       "koha": {
-        "05a": "[b][i]5 / 카인 (Cain) I",
-        "06a": "[b][i]6 / 카인 (Cain) II",
-        "06b": "[b][i]6 / 미래시 미래사 (未来視 未来死)",
-        "07a": "[b][i]7 / 봉마의 갈림길 I",
-        "08a": "[b][i]8 / 봉마의 갈림길 II",
-        "09a": "[b][i]9 / 오리가미 (折紙)",
-        "10a": "[b][i]10 / 오리가미 (檻髪)",
-        "11a": "[b][i]11 / 일곱 밤 (나나츠요루)",
-        "12a": "[b][i]햇볕의 꿈"
+        "05a": "[b][i]5 / Cain I",
+        "06a": "[b][i]6 / Cain II",
+        "06b": "[b][i]6 / Penglihatan Masa Depan, Kematian Masa Depan",
+        "07a": "[b][i]7 / Kejahatan di Setiap Sudut I",
+        "08a": "[b][i]8 / Kejahatan di Setiap Sudut II",
+        "09a": "[b][i]9 / Origami",
+        "10a": "[b][i]10 / Gumpalan Rambut",
+        "11a": "[b][i]11 / Nanaya",
+        "12a": "[b][i]MIMPI SINAR MATAHARI"
       },
       "others": {
-        "pro": "[b][i]프롤로그",
-        "epi": "[i]에필로그"
+        "pro": "[b][i]prolog",
+        "epi": "[i]epilog"
       }
     },
     "scenes": {
-      "openning": "[b][i]프롤로그 - Glass Moon",
-      "eclipse": "[b][i]에필로그",
-      "ending": "[b][i]크레딧"
+      "openning": "[b][i]Prolog - Bulan Kaca",
+      "eclipse": "[b][i]Epilog",
+      "ending": "[b][i]Kredit"
     },
-    "dead-end": "Dead end",
-    "osiete": "시에루 선생님의 수업"
+    "dead-end": "Akhir Buntu",
+    "osiete": "Pelajaran Ciel"
   },
   "credits": [
     {
       "center": [
-        "[center][font=serif]Planning / [left=15]Takeuchi Takashi",
-        "[center][font=serif][hide]Planning / [/][left=15]Nasu Kinoko"
+        "[center][font=serif]Perencanaan / [left=15]Takeuchi Takashi",
+        "[center][font=serif][hide]Perencanaan / [/][left=15]Nasu Kinoko"
       ]
     },
     {
       "center": [
         "",
-        "[right][font=serif]Creator / Scenario Writer / Scenario Programmer /",
+        "[right][font=serif]Kreator / Penulis Skenario / Programmer Skenario /",
         "[right][font=serif]Nasu Kinoko"
       ]
     },
     {
       "bottom": [
-        "[right][font=serif]Scenario Programming Assistant/[hide]OKSG",
+        "[right][font=serif]Asisten Pemrograman Skenario/[hide]OKSG",
         "[right][font=serif]OKSG"
       ]
     },
     {
       "center": [
         "",
-        "[right][font=serif]Character Design / Original Artist / CG /",
+        "[right][font=serif]Desain Karakter / Ilustrator Asli / CG /",
         "[right][font=serif]Takeuchi Takashi"
       ]
     },
     {
       "bottom": [
-        "[right][font=serif]CG Assistant / [hide]Fumicchi",
+        "[right][font=serif]Asisten CG / [hide]Fumicchi",
         "[right][font=serif]Fumicchi"
       ]
     },
     {
       "center": [
-        "[center][font=serif]Background / [left=15]",
-        "[center][font=serif][hide]Background / [/][left=15]Kuki Mamoru",
-        "[center][font=serif][hide]Background / [/][left=15]Takeuchi Takashi"
+        "[center][font=serif]Latar Belakang / [left=15]",
+        "[center][font=serif][hide]Latar Belakang / [/][left=15]Kuki Mamoru",
+        "[center][font=serif][hide]Latar Belakang / [/][left=15]Takeuchi Takashi"
       ]
     },
     {
       "top": [
-        "[left][font=serif]Programming / Scenery /",
+        "[left][font=serif]Pemrograman / Latar /",
         "[center][font=serif]Seibei"
       ]
     },
     {
       "top": [
-        "[left][font=serif]Composer / Arranger / Sound Effects",
+        "[left][font=serif]Komposer / Aransemen / Efek Suara",
         "[center][font=serif]KEITA HAGA"
       ]
     },
     {
       "bottom": [
-        "[right][font=serif]Special Thanks / [left=8/]",
+        "[right][font=serif]Ucapan Terima Kasih / [left=8/]",
         "[right][font=serif][left=8]Takahashi Naoki",
         "[right][font=serif][left=8]B46"
       ]
     },
     {
       "bottom": [
-        "[right][font=serif]Special Thanks / [left=8/]",
+        "[right][font=serif]Ucapan Terima Kasih / [left=8/]",
         "[right][font=serif][left=8]OKSG",
         "[right][font=serif][left=8]SUBTLE",
         "[right][font=serif][left=8]Kirihara Kojima",
         "[right][font=serif][left=8]Hayashi Youko",
-        "[right][font=serif][size=80%](Titles Omitted)"
+        "[right][font=serif][size=80%](Gelar Tidak Dicantumkan)"
       ]
     },
     {
       "bottom": [
-        "[right][font=serif]Playtesters /[left=3/][left=12]Uetsugi Hiroyoshi",
+        "[right][font=serif]Penguji Permainan /[left=3/][left=12]Uetsugi Hiroyoshi",
         "[right][font=serif][left=12]EDF Sakata",
         "[right][font=serif][left=12]K-1",
         "[right][font=serif][left=12]Shiten",
@@ -196,7 +199,7 @@
     },
     {
       "bottom": [
-        "[right][font=serif]Playtesters /[left=3/][left=12]B46",
+        "[right][font=serif]Penguji Permainan /[left=3/][left=12]B46",
         "[right][font=serif][left=12]Mikage",
         "[right][font=serif][left=12]Yamaguchi Tarou",
         "[right][font=serif][left=12]Yamazaki Seiji",
@@ -206,7 +209,7 @@
     },
     {
       "bottom": [
-        "[right][font=serif]Playtesters /[left=15]",
+        "[right][font=serif]Penguji Permainan /[left=15]",
         "[right][font=serif]ALL TYPE-MOON STAFF",
         "",
         "",
@@ -215,487 +218,637 @@
       ]
     },
     {
-      "center": "[center][font=serif]Game Director /[left=3/]Nasu Kinoko"
+      "center": "[center][font=serif]Sutradara Game /[left=3/]Nasu Kinoko"
     },
     {
-      "center": "[center][font=serif]Production Director /[left=3/]Takeuchi Takashi"
+      "center": "[center][font=serif]Direktur Produksi /[left=3/]Takeuchi Takashi"
     },
     {
-      "center": "[center][font=serif][left=5/]Produced by /[left=3/]TYPE-MOON"
+      "center": "[center][font=serif][left=5/]Diproduksi oleh /[left=3/]TYPE-MOON"
     },
     {
-      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON All right reserved.",
+      "center": "[center][font=serif][left=5/]Versi bahasa Inggris /[left=3/]mirror moon",
+      "delay": 4300
+    },
+    {
+      "center": [
+        "[left][font=serif]Pemrograman /[left=1/]chendo",
+        ""
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "",
+        "",
+        "[center][font=serif][left=12]Penerjemahan /[/][left=8]AstCd2",
+        "[center][font=serif][left=12/][left=8]Ryuusoul",
+        "[center][font=serif][left=12/][left=8]TakaJun",
+        "[center][font=serif][left=12/][left=8]tjm"
+      ],
+      "delay": 4300
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Additional Penerjemahan /[left=12]",
+        "[right][font=serif][left=8]chendo",
+        "[right][font=serif][left=8]Connor",
+        "[right][font=serif][left=8]Sheep Mafia"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "[center][font=serif][left=10]Penyuntingan /[/][left=8]Ryuusoul",
+        "[center][font=serif][left=10/][left=8]TakaJun"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "",
+        "[center][font=serif][left=10]Pemeriksaan Naskah /[/][left=8]Fuyutski",
+        "[center][font=serif][left=10/][left=8]Kuritsuchanrin",
+        "[center][font=serif][left=10/][left=8]LrdDimwit"
+      ],
+      "delay": 4300
+    },
+    {
+      "bottom": [
+        "[right][font=serif]Additional Pemeriksaan Naskah /[/][left=13]",
+        "[right][font=serif][left=10]Byrnedhead",
+        "[right][font=serif][left=10]Einherjar",
+        "[right][font=serif][left=10]EVILONE",
+        "[right][font=serif][left=10]OrganGrinder",
+        "[right][font=serif][left=10]Sheep Mafia",
+        "[right][font=serif][left=10]tjm"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "[center][font=serif][left=12]Image Penyuntingan /[/][left=8]Nichigo[/][left=12/]",
+        "[center][font=serif][left=12/][left=8]puKKa[/][left=12/]"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "[center][font=serif][left=20]Non-Ero Penyuntingan /",
+        "[center][font=serif][left=10/][left=10]Message"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "",
+        "[center][font=serif][left=25]Non-Ero Image Penyuntingan /",
+        "[center][font=serif][left=15/][left=10]DarkJedi2"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "",
+        "[center][font=serif][left=12]Non-Ero Pemeriksaan Naskah /[/][left=8]cyanoacry[/][left=12/]",
+        "[center][font=serif][left=12/][left=8]DarkJedi2[/][left=12/]",
+        "[center][font=serif][left=12/][left=8]sebasdoes[/][left=12/]",
+        "[center][font=serif][left=12/][left=8]TareJay[/][left=12/]"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": [
+        "",
+        "[center][font=serif][left=18]Manajemen Proyek Beta /[/][left=8]chendo",
+        "[center][font=serif][left=18/][left=8]Message",
+        "[center][font=serif][left=18/][left=8]Ryuusoul"
+      ],
+      "delay": 4300
+    },
+    {
+      "top": [
+        "[center][font=serif][left=12]Pengujian Beta /[/][size=80%][left=12]Arturias[/][left=12]Message",
+        "[center][font=serif][left=12/][size=80%][left=12]Choco[/][left=12]Misuzu",
+        "[center][font=serif][left=12/][size=80%][left=12]Connor[/][left=12]MJPByron",
+        "[center][font=serif][left=12/][size=80%][left=12]cyanoacry[/][left=12]NegativeZero",
+        "[center][font=serif][left=12/][size=80%][left=12]DarkJedi2[/][left=12]Omega",
+        "[center][font=serif][left=12/][size=80%][left=12]Drakenavarone[/][left=12]Radical R",
+        "[center][font=serif][left=12/][size=80%][left=12]DrmChsr0[/][left=12]RhoSangJin",
+        "[center][font=serif][left=12/][size=80%][left=12]enthrop[/][left=12]RoyalKnight",
+        "[center][font=serif][left=12/][size=80%][left=12]Gaudeamus[/][left=12]Ryuusoul",
+        "[center][font=serif][left=12/][size=80%][left=12]Heretic Kazuma[/][left=12]sebasdoes",
+        "[center][font=serif][left=12/][size=80%][left=12]koko775[/][left=12]TareJay",
+        "[center][font=serif][left=12/][size=80%][left=12]litghost[/][left=12]TakaJun",
+        "[center][font=serif][left=12/][size=80%][left=12]MHOOO[/][left=12]Velocity7"
+      ],
+      "delay": 8600
+    },
+    {
+      "center": "[center][font=serif]Rekayasa Rilis /[left=3/]Message",
+      "delay": 4300
+    },
+    {
+      "top": [
+        "[left][font=serif]Ucapan Terima Kasih /",
+        "",
+        "[center][font=serif][left=40]insani",
+        "[center][font=serif][left=40]Ogapee",
+        "[center][font=serif][left=5/][left=35]atas kerja luar biasa mereka pada ONScripter",
+        "",
+        "[center][font=serif][left=40]TheXev",
+        "[center][font=serif][left=5/][left=35]atas pekerjaan dasar pemrograman awalnya",
+        "",
+        "[center][font=serif][left=40]Kawatori Shinji",
+        "[center][font=serif][left=5/][left=35]atas pengujian kandidat rilis",
+        "",
+        "[center][font=serif][left=40]Shirakani and the whole alpha test crew"
+      ],
+      "delay": 4300
+    },
+    {
+      "center": "[center][font=serif]Terima kasih telah bermain",
+      "delay": 4300
+    },
+    {
+      "bottom": "[right][font=serif][noline][color=black][copy/] 2000 TYPE-MOON Hak cipta dilindungi.",
       "delay": 21500,
       "bg": "#ffffff"
     }
   ],
   "plus_disc_scenario": {
-    "pd_alliance": "Alliance of Illusionary Eyes",
+    "pd_alliance": "Aliansi Mata Ilusi",
     "pd_geccha": "Geccha",
     "pd_geccha2": "Geccha 2",
-    "pd_experiment": "Kinoko's Masterpiece Experimental Theater"
+    "pd_experiment": "Teater Eksperimental Karya Terbaik Kinoko"
   },
   "choices": {
     "f20": [
-      "１．홈룸까지　앞으로　몇　분．지금은　교실로직행해야　한다．",
-      "２．……어쩐지　신경이　쓰인다．상황을　보러가자．"
+      "1. Tinggal beberapa menit lagi sebelum wali kelas masuk. Aku harus segera ke sana.",
+      "2. …… Aku penasaran, jadi akan kulihat sebentar."
     ],
     "f21": [
-      "１．복도로　나와서　생각한다．",
-      "２．식당으로　먹으러　간다．",
-      "３．교실에　남아　식사를　한다．"
+      "1. Keluar ke koridor untuk memikirkannya.",
+      "2. Pergi makan di kantin.",
+      "3. Makan siang di kelas."
     ],
     "f22": [
-      "１．교실에　남아　식사를　한다．",
-      "２．식당으로　먹으러　간다．",
-      "３．복도로　나와서　생각한다．"
+      "1. Makan siang di kelas.",
+      "2. Pergi makan di kantin.",
+      "3. Keluar ke koridor untuk memikirkannya."
     ],
     "f31": [
-      "１．적당히　각오를　하고，저택에　돌아가기로하자．",
-      "２．조금만　더　학교에　남아　있자．"
+      "1. Menenangkan diri, lalu kembali ke kediaman.",
+      "2. Tetap di sekolah sedikit lebih lama."
     ],
     "f201": [
-      "１．여동생　아키하의　기억이다．",
-      "２．활발했던　여자애의　기억이다．",
-      "３．창가에　있던　소녀의　기억이다．"
+      "1. Tentang adik perempuanku, Akiha.",
+      "2. Tentang gadis ceria itu.",
+      "3. Tentang gadis di dekat jendela."
     ],
     "f42": [
-      "１．거실에　가서　아키하랑　이야기를　하자．",
-      "２．내　방에서　얌전히　있자．",
-      "３．코하쿠씨　방에　텔레비전을　보러　가자．"
+      "1. Pergi ke ruang keluarga dan berbicara dengan Akiha.",
+      "2. Tetap di kamarku.",
+      "3. Pergi menonton TV di kamar Kohaku-san."
     ],
     "f46": [
-      "１．상황을　보러　간다．",
-      "２．얌전히　잔다．"
+      "1. Pergi memeriksanya.",
+      "2. Pergi tidur."
     ],
     "f183": [
-      "１．……저택으로　돌아간다．",
-      "２．……아직　기다려　본다．"
+      "1. …… Kembali ke kediaman.",
+      "2. …… Tetap menunggu."
     ],
     "f184": [
-      "１．……아직　기다려　본다．",
-      "２．……저택으로　돌아간다．"
+      "1. …… Tetap menunggu.",
+      "2. …… Kembali ke kediaman."
     ],
     "f185": [
-      "１．……아직　기다려　본다．",
-      "２．……저택으로　돌아간다．"
+      "1. …… Tetap menunggu.",
+      "2. …… Kembali ke kediaman."
     ],
     "f189": [
-      "１．어젯밤의　뒷골목으로　서둘러　가자．",
-      "２．……이대로，공원에　있자．",
-      "３．알퀘이드의　방으로　가자．"
+      "1. Bergegas ke gang yang sama seperti tadi malam.",
+      "2. …… Menunggu di taman ini.",
+      "3. Pergi ke kamar Arcueid."
     ],
     "f284": [
-      "１．코하쿠씨는　방해만　된다．",
-      "２．코하쿠씨　말대로다．"
+      "1. Kohaku-san menghalangi.",
+      "2. Seperti yang Kohaku-san katakan."
     ],
     "f365": [
-      "１．동관　１층이다．",
-      "２．서관　１층이다．",
-      "３．동관　２층이다．",
-      "４．서관　２층이다．"
+      "1. Sayap timur, lantai satu.",
+      "2. Sayap barat, lantai satu.",
+      "3. Sayap timur, lantai dua.",
+      "4. Sayap barat, lantai dua."
     ],
     "f370": [
-      "１．안경을　벗고，죽일　마음이　들었다．",
-      "２．우선은　아키하의　방에서　떨어지려고　했다．"
+      "1. Melepas kacamataku dan bersiap untuk membunuh.",
+      "2. Pertama, aku harus menjauhkan kami dari kamar Akiha."
     ],
     "f194": [
-      "１．쓸데없는　일이　되더라도　알퀘이드를　찾아야만　한다．",
-      "２．얌전히　저택으로　돌아가자．",
-      "３．이렇게　되면，나　혼자서라도　로어를　찾는다．"
+      "1. Meski sia-sia, aku akan mencari Arcueid.",
+      "2. Menerimanya dan kembali ke kediaman.",
+      "3. Kalau memang begini keadaannya, aku akan mencari Roa sendiri."
     ],
     "f292": [
-      "１．안돼，코하쿠씨를　내보내야　해．",
-      "２．……식사만，놓고　가게　하자．"
+      "1. Tidak, aku harus menyuruh Kohaku-san pergi.",
+      "2. …… Biarkan saja dia meninggalkan makanan di sini."
     ],
     "f295": [
-      "１．……이런　내　모습，보일　수　없다．",
-      "２．……그래도，목소리를　듣고　싶다．"
+      "1. …… Aku tak boleh membiarkannya melihatku seperti ini.",
+      "2. …… Tapi, aku tetap ingin mendengar suaranya."
     ],
     "f297": [
-      "１．앞으로　도망친다．",
-      "２．뒤로　도망친다．"
+      "1. Kabur ke depan.",
+      "2. Kabur ke belakang."
     ],
     "f299": [
-      "１．……안경을　벗는다．",
-      "２．……안경을　벗지　않는다．"
+      "1. …… Lepaskan kacamataku.",
+      "2. …… Jangan lepaskan kacamataku."
     ],
     "f302": [
-      "１．있는　그대로의　선배가　좋아．",
-      "２．안경을　쓰지　않은　선배는　선배가　아니야！"
+      "1. Aku suka penampilan alami Senpai.",
+      "2. Senpai bukan Senpai kalau tidak memakai kacamatanya!"
     ],
     "f375": [
-      "１．당장，달려가　뒤쫓는다．",
-      "２．한숨　돌리고，진정하고　나서　뒤쫓는다．"
+      "1. Kejar dia sekarang juga.",
+      "2. Tarik napas, tenangkan diri, lalu kejar dia."
     ],
     "f378": [
-      "１．……발을　멈춘다．",
-      "２．……더　이상，놈의　말에는　넘어가지　않는다．"
+      "1. …… Berhenti.",
+      "2. …… Aku tak akan tertipu oleh kata-katanya."
     ],
     "f380": [
-      "１．……아키하를　쫓아간다．",
-      "２．……난，할　수　없다．"
+      "1. …… Susul Akiha.",
+      "2. …… Aku tak sanggup."
     ],
     "f381": [
-      "１．…………약속을，지킨다．",
-      "２．…………그것만은，할　수　없다．"
+      "1. …… Tepati janjiku.",
+      "2. …… Aku tak bisa melakukan itu."
     ],
     "f383": [
-      "１．……아키하한테，이　생명을　돌려준다．",
-      "２．……그렇게는，할　수　없다．"
+      "1. …… Kembalikan kehidupan ini kepada Akiha.",
+      "2. …… Aku tak bisa melakukan itu."
     ],
     "f52": [
-      "１．약속을　지킨다．",
-      "２．알퀘이드를　잊을　수　없다．"
+      "1. Aku akan menepati janjiku.",
+      "2. Aku tak akan pernah melupakan Arcueid."
     ],
     "f307": [
-      "１．알퀘이드를　따른다．",
-      "２．알퀘이드는　따를　수　없다．"
+      "1. Patuhi Arcueid.",
+      "2. Jangan patuhi Arcueid."
     ],
     "f405": [
-      "１．문을　연다．",
-      "２．……어째서　문을　잠가　놓았지？"
+      "1. Buka kuncinya.",
+      "2. …… Kenapa tadi aku mengunci pintunya?"
     ],
     "f409": [
-      "１．아키하의　이름을　외친다．",
-      "２．코하쿠의　이름을　외친다．"
+      "1. Panggil nama Akiha.",
+      "2. Panggil nama Kohaku."
     ],
     "f416": [
-      "１．코하쿠씨를　만나러　간다．",
-      "２．마키히사의　방을　조사해　본다．"
+      "1. Temui Kohaku-san.",
+      "2. Selidiki kamar Makihisa."
     ],
     "f419": [
-      "１．……밖으로　나가　본다．",
-      "２．얌전히　방으로　돌아간다．"
+      "1. …… Pergi melihat ke luar.",
+      "2. Langsung kembali ke kamarku."
     ],
     "f425": [
-      "１．[line=4]여기서　처치한다．",
-      "２．[line=4]일단　물러선다．"
+      "1. [line=4]Bunuh dia sekarang.",
+      "2. [line=4]Mundur dulu untuk sementara."
     ],
     "f427": [
-      "１．……눈치채기　전에　처치한다．",
-      "２．……지나간　다음，등뒤를　공격한다．"
+      "1. …… Bunuh dia sebelum dia menyadari keberadaanku.",
+      "2. …… Tunggu sampai dia lewat, lalu serang dari belakang."
     ],
     "f51": [
-      "１．아키하한테　인사를　한다．",
-      "２．코하쿠씨한테　인사를　한다．",
-      "３．두　사람한테　인사를　한다．"
+      "1. Sapa Akiha.",
+      "2. Sapa Kohaku-san.",
+      "3. Sapa mereka berdua."
     ],
     "f57": [
-      "１．교실에서　먹자．",
-      "２．식당에　가자．",
-      "３．다도실에　얼굴을　내밀러　가자．"
+      "1. Di ruang kelas.",
+      "2. Pergi ke kantin.",
+      "3. Pergi ke ruang upacara minum teh."
     ],
     "f65": [
-      "１．이건，분명히　안좋은　꿈이야．",
-      "２．틀림없이，내가　일으킨　현실이다．"
+      "1. Ini hanya mimpi buruk.",
+      "2. Ini, tanpa diragukan lagi, adalah kenyataan yang kuciptakan dengan tanganku sendiri."
     ],
     "f204": [
-      "１．아키하에게　인사를　한다．",
-      "２．코하쿠씨에게　인사를　한다．",
-      "３．두　사람에게　인사를　한다．"
+      "1. Sapa Akiha.",
+      "2. Sapa Kohaku-san.",
+      "3. Sapa mereka berdua."
     ],
     "f205": [
-      "１．아키하에게　인사를　한다．",
-      "２．코하쿠씨에게　인사를　한다．",
-      "３．두　사람에게　인사를　한다．"
+      "1. Sapa Akiha.",
+      "2. Sapa Kohaku-san.",
+      "3. Sapa mereka berdua."
     ],
     "f206": [
-      "１．유미즈카　사츠키의　일을　묻는다．",
-      "２．……가만히　상황을　본다．"
+      "1. Tanyakan tentang Yumizuka Satsuki.",
+      "2. …… Duduk saja dalam diam."
     ],
     "f210": [
-      "１．시엘　선배　말이　맞다．",
-      "２．……아니，역시　속이　메스껍다．"
+      "1. Ciel-senpai benar.",
+      "2. …… Tidak, aku benar-benar sedang tidak enak badan."
     ],
     "f212": [
-      "１．히스이를　만나러　간다．",
-      "２．코하쿠씨를　도우러　간다．",
-      "３．방에　남는다．"
+      "1. Temui Hisui.",
+      "2. Bantu Kohaku-san.",
+      "3. Tetap di kamarku."
     ],
     "f211": [
-      "１．보러　간다．",
-      "２．보러　가지　않는다．"
+      "1. Pergi melihatnya.",
+      "2. Jangan pergi melihatnya."
     ],
     "f69": [
-      "１．아키하에　대한　이야기를　한다．",
-      "２．코하쿠씨에　대한　이야기를　한다．",
-      "３．저택에　대한　이야기를　한다．"
+      "1. Bicarakan Akiha.",
+      "2. Bicarakan Kohaku-san.",
+      "3. Bicarakan kediaman."
     ],
     "f75": [
-      "１．……협력，한다．",
-      "２．아니，절대로　협력하지　않아．",
-      "３．어떻게든　도망친다．"
+      "1. …… Aku akan bekerja sama.",
+      "2. Tidak, aku tidak akan bekerja sama.",
+      "3. Cari cara untuk melarikan diri."
     ],
     "f80": [
-      "１．역시　도망쳐야겠지．",
-      "２．……그래도，이녀석을　내버려둘　수는　없어．"
+      "1. Pada akhirnya, aku memang harus melarikan diri.",
+      "2. …… Meski begitu, aku tak bisa meninggalkannya sendirian."
     ],
     "f81": [
-      "１．……어쩔　수　없지．잠깐만이야．",
-      "２．……안돼．왠지，안　좋은　예감이　든다．"
+      "1. …… Baiklah, tapi sebentar saja.",
+      "2. …… Tidak. Perasaanku tidak enak tentang ini."
     ],
     "f84": [
-      "１．저택으로　돌아가자고　생각한다．",
-      "２．호텔로　돌아가자고　생각한다．"
+      "1. Kurasa aku akan kembali ke kediaman.",
+      "2. Kurasa aku akan kembali ke hotel."
     ],
     "f88": [
-      "１．[line=3]내가，바깥　상황을　보러　가야　한다．",
-      "２．지금은　아직，방에서　상황을　지켜보자．"
+      "1. [line=3]Aku harus memeriksa apa yang terjadi di luar.",
+      "2. Untuk sekarang, aku akan tetap di dalam kamar dan berjaga-jaga."
     ],
     "f235": [
-      "１．유미즈카를　찾으러　간다．",
-      "２．학교를　찾아본다．",
-      "３．거리를　찾아본다．"
+      "1. Cari Yumizuka.",
+      "2. Cari di sekitar sekolah.",
+      "3. Cari di sekitar kota."
     ],
     "f240": [
-      "１．유미즈카를　찾으러　간다．",
-      "２．그렇게　위험한　짓은　할　수　없다．"
+      "1. Pergi mencari Yumizuka.",
+      "2. Aku tak bisa melakukan sesuatu yang sebegitu berbahayanya."
     ],
     "f242half": [
-      "１．좋아해．",
-      "２．싫어해．",
-      "３．대답할　수　없어．"
+      "1. Aku menyukainya.",
+      "2. Aku membencinya.",
+      "3. Aku tak bisa menjawabnya."
     ],
     "f94": [
-      "１．가능하면，거절，하고　싶지만[line=3]．",
-      "２．아냐，그런　괴물과　싸울　수는　없어．"
+      "1. Aku ingin menolak, tapi[line=3]",
+      "2. Tidak, mana mungkin aku bisa menghadapi monster seperti itu."
     ],
     "f97": [
-      "１．네로에게　달려든다．",
-      "２．……아냐，아직　이르다．"
+      "1. Menerjang ke arah Nrvnqsr.",
+      "2. …… Tidak, masih terlalu dini."
     ],
     "f98": [
-      "１．가능하면，거절，하고　싶지만[line=3]．",
-      "２．아냐，그런　괴물과　싸울　수는　없어．"
+      "1. Aku ingin menolak, tapi[line=3]",
+      "2. Tidak, mana mungkin aku bisa menghadapi monster seperti itu."
     ],
     "f99": [
-      "１．네로에게　달려든다．",
-      "２．……아직　이르다．"
+      "1. Menerjang ke arah Nrvnqsr.",
+      "2. …… Masih terlalu dini."
     ],
     "f101": [
-      "１．지금은　참고，찬스를　기다린다．",
-      "２．이렇게　되면　본체를　박살낼　뿐이다．"
+      "1. Untuk sekarang, aku akan menahan diri dan menunggu kesempatan.",
+      "2. Aku harus menghancurkan tubuh utamanya."
     ],
     "f305": [
-      "１．……안되겠어，그럴　기분이　아냐．",
-      "２．물론　찬성이지．"
+      "1. Tidak, aku benar-benar tidak berminat.",
+      "2. Tentu saja aku setuju."
     ],
     "f306": [
-      "１．……안되겠어，그럴　기분이　아냐．",
-      "２．물론　찬성이지．"
+      "1. Tidak, aku benar-benar tidak berminat.",
+      "2. Tentu saja aku setuju."
     ],
     "f303": [
-      "１．어째서　전학왔는지　따진다．",
-      "２．……아리히코를　소개해　놓자．",
-      "３．조금　전까지　내숭을　떨고　있었어？"
+      "1. Tanyakan kenapa dia pindah ke sekolah ini.",
+      "2. …… Sebaiknya aku memperkenalkan Arihiko.",
+      "3. Apa dia tadi berpura-pura polos?"
     ],
     "f317": [
-      "１．코하쿠씨의　일을　돕는다．",
-      "２．히스이의　일을　돕는다．"
+      "1. Pergi membantu Kohaku-san.",
+      "2. Pergi membantu Hisui."
     ],
     "f108": [
-      "１．사정을　이야기할　수는　없으니까，적어도솔직하게　사과한다．",
-      "２．사정을　이야기할　수는　없으니까，어떻게든　숨긴다．",
-      "３．아니，여기서는　정직하게　사실을　이야기한다．"
+      "1. Aku tak bisa menjelaskan situasinya, jadi setidaknya aku akan meminta maaf.",
+      "2. Aku tak bisa menjelaskan situasinya, jadi aku akan berbohong sebisaku.",
+      "3. Tidak, sebaiknya aku mengatakan yang sebenarnya."
     ],
     "f112": [
-      "１．……거리에　나가，찾아본다．",
-      "２．교실에　남아　멍하니　있는다．",
-      "３．어서　저택으로　돌아가서　쉬기로　하자．"
+      "1. …… Pergi ke kota dan mencarinya.",
+      "2. Melamun di ruang kelas.",
+      "3. Langsung kembali ke kediaman dan beristirahat."
     ],
     "f116a": [
-      "１．알퀘이드일지도　몰라．",
-      "２．시엘　선배일지도　몰라．",
-      "３．아키하일지도　몰라．",
-      "４．히스이일지도　몰라．",
-      "５．코하쿠씨일지도　몰라．"
+      "1. Mungkin Arcueid.",
+      "2. Mungkin Ciel-Senpai.",
+      "3. Mungkin Akiha.",
+      "4. Mungkin Hisui.",
+      "5. Mungkin Kohaku-san."
     ],
     "f200": [
-      "１．솔직히　사과한다．",
-      "２．어떻게든　속여넘긴다．",
-      "３．사실대로　이야기한다．"
+      "1. Aku akan meminta maaf.",
+      "2. Coba mengelabui dia.",
+      "3. Katakan yang sebenarnya."
     ],
     "f222": [
-      "１．……아냐，그건　사람을　잘못　본　거야．",
-      "２．어젯밤의　일을　물어본다．"
+      "1. …… Tidak, pasti orang lain.",
+      "2. Tanyakan tentang tadi malam."
     ],
     "f225": [
-      "１．좋았어，먹자．",
-      "２．좋았어，먹지　말자．"
+      "1. Baiklah, aku akan makan.",
+      "2. Baiklah, aku tidak akan makan."
     ],
     "f230": [
-      "１．아니，그렇게　부끄러운　짓은　할　수　없으니　거절한다．",
-      "２．아니，상관없이　받아들인다．"
+      "1. Tidak. Aku menolak melakukan hal yang memalukan seperti itu.",
+      "2. Terserah. Aku akan mengangguk saja."
     ],
     "f325": [
-      "１．어째서　전학왔는지　따진다．",
-      "２．……아리히코를　소개해　놓자．",
-      "３．조금　전까지　내숭을　떨고　있었어？"
+      "1. Tanyakan kenapa dia pindah ke sekolah ini.",
+      "2. …… Sebaiknya aku memperkenalkan Arihiko.",
+      "3. Apa dia tadi berpura-pura polos?"
     ],
     "f329": [
-      "１．혼자서　돌아간다．",
-      "２．아키하의　교실에　가　본다．"
+      "1. Pulang sendirian.",
+      "2. Pergi ke ruang kelas Akiha."
     ],
     "f334": [
-      "１．거실에　간다．",
-      "２．저택　별채에　가　본다．",
-      "３．저녁식사　때까지　얌전히　있는다．"
+      "1. Pergi ke ruang keluarga.",
+      "2. Pergi ke bangunan terpisah.",
+      "3. Tetap di sini sampai waktu makan malam."
     ],
     "f338": [
-      "１．별채에　가　본다．",
-      "２．이제　잔다．"
+      "1. Pergi ke bangunan terpisah.",
+      "2. Langsung tidur saja."
     ],
     "f386": [
-      "１．히스이를　만나러　간다．",
-      "２．코하쿠씨를　도우러　간다．",
-      "３．아키하의　방에　간다．"
+      "1. Temui Hisui.",
+      "2. Bantu Kohaku-san.",
+      "3. Pergi ke kamar Akiha."
     ],
     "f129": [
-      "１．복도로　나가서　말을　걸자．",
-      "２．아냐，나하고는　관계없을지도　모르니까　교실에서　좀　지켜보자．",
-      "３．빈틈　발견．몰래　뒤로　돌아가　놀래켜　볼까！"
+      "1. Aku akan keluar ke koridor dan berbicara dengannya.",
+      "2. Tidak, sepertinya itu bukan urusanku, jadi aku akan mengawasi dari sini saja.",
+      "3. Ada kesempatan! Aku akan mengejutkannya dari belakang!"
     ],
     "f135": [
-      "１．무작정　알퀘이드를　찾는다．",
-      "２．일단　저택으로　돌아간다．"
+      "1. Mencari Arcueid tanpa tujuan.",
+      "2. Kembali ke kediaman."
     ],
     "f244": [
-      "１．그래，얌전히　아리히코랑　식당에　가자．",
-      "２．아니，미움받아도　선배를　만나러　가자．"
+      "1. Ya, aku akan pergi ke kantin bersama Arihiko.",
+      "2. Tidak, meskipun dia membenciku, aku akan menemui Senpai."
     ],
     "f249": [
-      "１．어서어서　저택으로　돌아가자．",
-      "２．다도실에　얼굴을　내밀러　가자．",
-      "３．어쩐지，거리로　나가　보자．"
+      "1. Kembali ke kediaman.",
+      "2. Pergi ke ruang upacara minum teh.",
+      "3. Pergi ke kota."
     ],
     "f256": [
-      "１．알퀘이드를，가만　놔둘　수　없다．",
-      "２．그　사람은，소중한　선배다．"
+      "1. Aku tak bisa meninggalkan Arcueid sendirian.",
+      "2. Senpai sangat berarti bagiku."
     ],
     "f343": [
-      "１．조금　진정하고　나서　거실로　가자．",
-      "２．괜찮으니까　거실로　가자．",
-      "３．좀만　더　쉬었다　가자．"
+      "1. Tenangkan diri sebentar, lalu pergi ke ruang keluarga.",
+      "2. Aku baik-baik saja, jadi aku akan pergi ke ruang keluarga.",
+      "3. Sebaiknya aku beristirahat sedikit lebih lama."
     ],
     "f347": [
-      "１．아키하한테는　지금　교복이　어울린다．",
-      "２．아키하한테는　우리　교복이　좋다．"
+      "1. Seragam Akiha yang sekarang lebih cocok untuknya.",
+      "2. Seragam sekolah kita lebih cocok untuknya."
     ],
     "f350": [
-      "１．히스이의　일을　돕는다．",
-      "２．코하쿠씨의　일을　돕는다．"
+      "1. Pergi membantu Hisui.",
+      "2. Pergi membantu Kohaku-san."
     ],
     "f391": [
-      "１．상담한다．",
-      "２．상담하지　않는다．"
+      "1. Bicarakan hal itu dengannya.",
+      "2. Jangan membicarakan hal itu dengannya."
     ],
     "f394": [
-      "１．아버지　방에　간다．",
-      "２．방에　있는다．"
+      "1. Pergi ke kamar ayah.",
+      "2. Tetap di kamarku."
     ],
     "f395": [
-      "１．밤거리에　나가　본다．",
-      "２．잠들지　말고　아침을　맞이해　본다．"
+      "1. Pergi ke kota pada malam hari.",
+      "2. Jangan tidur dan tunggu sampai pagi."
     ],
     "f143": [
-      "１．여기선　쾌활하게　인사를　해서　분위기를누그러뜨리자．",
-      "２．서투른　짓은　하지　말고，조용히　인사를하자．",
-      "３．아니아니，어쨌든　사과를　할　수밖에　없겠지．"
+      "1. Sebaiknya aku mencairkan suasana dengan sapaan ceria.",
+      "2. Aku tak akan melakukan hal bodoh, jadi sapa dia seperti biasa saja.",
+      "3. Tidak, tidak. Sekarang yang bisa kulakukan hanyalah meminta maaf."
     ],
     "f149": [
-      "１．지금　당장　뒷마당으로　간다．",
-      "２．수업이　끝날　때까지　아무　일도　없기를빈다．",
-      "３．몰라．무시한다．"
+      "1. Pergi ke halaman sekarang.",
+      "2. Berharap dia tidak melakukan apa-apa sampai pelajaran selesai.",
+      "3. Terserah. Aku akan mengabaikannya."
     ],
     "f153": [
-      "１．그래도，히스이한테는　정직하게　이야기해놓자．",
-      "２．아니，누구한테도　알게　할　수는　없다．"
+      "1. Meski begitu, aku akan mengatakan yang sebenarnya kepada Hisui.",
+      "2. Tidak, aku tak boleh membiarkan siapa pun mengetahuinya."
     ],
     "f260": [
-      "１．아냐，거실로　가자．",
-      "２．그런　것보다　학교로　가자．"
+      "1. Tidak, ayo pergi ke ruang keluarga.",
+      "2. Lebih penting lagi, aku harus pergi ke sekolah."
     ],
     "f267": [
-      "１．확실히　말해　준다．",
-      "２．냉정하게　말해　준다．"
+      "1. Katakan terus terang.",
+      "2. Katakan dengan tenang."
     ],
     "f353": [
-      "１．그래도，아키하한테　인사　정도는　할　수있을　거야．",
-      "２．……안돼，방으로　돌아가자．"
+      "1. Meski begitu, setidaknya aku bisa mengucapkan selamat pagi kepada Akiha.",
+      "2. …… Aku tak bisa. Ayo kembali ke kamarku."
     ],
     "f354": [
-      "１．아키하의　교실에　간다．",
-      "２．……아니，어설프게　만나지　않는　편이　좋다．"
+      "1. Pergi ke ruang kelas Akiha.",
+      "2. Tidak, aku tak perlu menemuinya."
     ],
     "f355": [
-      "１．아키하의　교실에　간다．",
-      "２．……아니，어설프게　만나지　않는　편이　좋다．"
+      "1. Pergi ke ruang kelas Akiha.",
+      "2. Tidak, aku tak perlu menemuinya."
     ],
     "f358": [
-      "１．시엘한테　어젯밤의　사건을　상담한다．",
-      "２．……그런　쓸데없는　짓은　안　한다．"
+      "1. Bicarakan tadi malam dengan Ciel.",
+      "2. …… Itu hanya akan membuang-buang waktu."
     ],
     "f399": [
-      "１．코하쿠씨한테　만들어　달라고　한다．",
-      "２．히스이한테　부탁해　본다．"
+      "1. Minta Kohaku-san membuatkan sesuatu.",
+      "2. Minta Hisui membuatkan sesuatu."
     ],
     "f402": [
-      "１．……이런　걸로는　전혀　충분하지　않다．",
-      "２．……몸이　원래대로　되었으니，히스이한테감사하지　않으면　안된다．"
+      "1. …… Ini saja sama sekali tidak cukup.",
+      "2. …… Aku sudah bisa bergerak lagi, jadi sebaiknya aku berterima kasih kepadanya."
     ],
     "f159": [
-      "１．……아키하가　말하는　대로　한다．",
-      "２．아니，무리를　해서라도　알퀘이드를　만나러　간다．"
+      "1. …… Ikuti perkataan Akiha.",
+      "2. Tidak, aku harus memaksakan diri untuk menemui Arcueid."
     ],
     "f361": [
-      "１．[line=3]스스로　매듭을　지으러　간다．",
-      "２．아니，저택에　남아　있자．"
+      "1. …… Pergi dan tentukan nasibku sendiri.",
+      "2. Tidak, aku akan tetap di kediaman."
     ],
     "f162": [
-      "１．……할　수　없지．알퀘이드하고　같이　있자．",
-      "２．……할　수　없는　게　아냐．학교에　가야한다．"
+      "1. …… Mau bagaimana lagi. Aku akan pergi bersama Arcueid.",
+      "2. …… Masih ada pilihan lain. Sebaiknya aku pergi ke sekolah."
     ],
     "f163": [
-      "１．그야　제멋대로니까　그렇지．",
-      "２．그야　내가　싫으니까　그렇지．",
-      "３．그야　흡혈귀니까　그렇지．"
+      "1. Yah, karena kamu egois, bukan?",
+      "2. Yah, karena kamu membenciku, bukan?",
+      "3. Yah, karena kamu seorang vampir, bukan?"
     ],
     "f168": [
-      "１．정식　코스다．영화관에　데려가자．",
-      "２．역시　뒷골목　같은　데를　좋아할려나？",
-      "３．……잘　모르겠으니까，공원으로　하자．"
+      "1. Seperti biasa saja, ajak dia ke bioskop.",
+      "2. Dia mungkin lebih suka tempat seperti gang belakang, bukan?",
+      "3. …… Aku tidak begitu tahu, jadi untuk sekarang ayo pergi ke taman."
     ],
     "f172": [
-      "１．좋았어，어젯밤의　일을　이야기해　보자．",
-      "２．그러면，알퀘이드의『적』에　대해서　자세히　물어보자．",
-      "３．자　그럼，알퀘이드의　취미ㆍ사고ㆍ경력　및　쓰리　사이즈에　대해　심문할　수밖에！"
+      "1. Baiklah, akan kuceritakan tentang tadi malam.",
+      "2. Kalau begitu, mari kita dengar lebih banyak tentang \"musuh\" Arcueid.",
+      "3. Yah, aku harus menanyainya tentang hobi, riwayat hidup, dan ukuran tubuhnya!"
     ],
     "f178": [
-      "１．알퀘이드의　맨션에　가자．",
-      "２．번화가를　찾아보자．",
-      "３．……학교，일까？"
+      "1. Pergi ke apartemen Arcueid.",
+      "2. Cari di kawasan pertokoan.",
+      "3. …… Mungkin di sekolah?"
     ],
     "f180": [
-      "１．싫어하는　짓은，할　수　없어．",
-      "２．그저，갖고　싶을　뿐이다．"
+      "1. Aku tak bisa melakukan sesuatu yang tidak dia inginkan.",
+      "2. Aku hanya… menginginkannya, itu saja."
     ],
     "f273": [
-      "１．여기서　기다려　본다．",
-      "２．교실로　가　본다．",
-      "３．뒷마당에　가　본다．"
+      "1. Tunggu di sini.",
+      "2. Pergi ke ruang kelas.",
+      "3. Pergi ke belakang sekolah."
     ],
     "f277": [
-      "１．이대로　교실에서　가만히　있자．",
-      "２．……점심을　먹으러　가자．"
+      "1. Melamun di ruang kelas ini.",
+      "2. …… Pergi makan siang."
     ],
     "f279": [
-      "１．괜찮은　거　아냐？",
-      "２．……아냐，아무래도　괜찮지가　않다．"
+      "1. Kurasa begitu.",
+      "2. …… Tidak, itu penting."
     ],
     "f362": [
-      "１．……살아　남을，수밖에　없다．",
-      "２．……난，못해．"
+      "1. …… Aku harus tetap hidup.",
+      "2. …… Aku tak sanggup."
     ]
   }
 }
